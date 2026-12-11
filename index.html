@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#241b2b">
+  <title>Entre Olhares 💌</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Entre Olhares início"><span class="brand-icon">♡</span> entre olhares</a>
+      <button id="soundToggle" class="quiet-button" type="button" aria-label="Alternar efeitos sonoros">♫ <span>Som</span></button>
+    </header>
+
+    <section id="startScreen" class="screen start-screen">
+      <div class="cover-art">
+        <div class="cover-orbit orbit-a"></div><div class="cover-orbit orbit-b"></div>
+        <span class="cover-heart heart-a">♡</span><span class="cover-heart heart-b">✦</span>
+        <div class="cover-letter"><span>uma história</span><strong>Entre<br>Olhares</strong><i>♡</i></div>
+      </div>
+      <p class="eyebrow">UMA HISTÓRIA DE ESCOLHAS</p>
+      <h1>Alguns encontros<br><em>mudam tudo.</em></h1>
+      <p class="intro">Amizades, sentimentos inesperados e decisões que podem mudar o rumo da sua história.</p>
+      <div class="name-field">
+        <label for="playerName">Como podemos chamar você?</label>
+        <input id="playerName" maxlength="18" placeholder="Seu nome..." autocomplete="given-name">
+      </div>
+      <button id="startButton" class="primary-button" type="button">Começar minha história <span>→</span></button>
+      <p class="tiny-note">Um romance interativo • Capítulo 1</p>
+    </section>
+
+    <section id="gameScreen" class="screen game-screen hidden">
+      <div class="story-header">
+        <div><p class="eyebrow" id="chapterLabel">CAPÍTULO 1</p><h2 id="sceneTitle">Um novo começo</h2></div>
+        <div class="chapter-mark">01 <span>/ 03</span></div>
+      </div>
+      <div class="progress-track"><div id="progressBar" class="progress-fill"></div></div>
+      <div class="scene-art" id="sceneArt">
+        <div class="scene-sun"></div><div class="scene-building"></div><div class="scene-tree"></div>
+        <div class="scene-caption" id="artCaption">O primeiro dia</div>
+      </div>
+      <div class="story-card">
+        <div class="speaker-row"><span class="speaker-dot"></span><span id="speaker">Narrador</span><span id="mood" class="mood">✧</span></div>
+        <p id="storyText" class="story-text"></p>
+        <div id="choices" class="choices"></div>
+        <div class="story-footer"><span id="sceneCount">CENA 1</span><span>Suas escolhas importam ♡</span></div>
+      </div>
+      <aside class="affinity-panel">
+        <div class="affinity-heading"><span>SEUS LAÇOS</span><span class="affinity-hint">Afinidade</span></div>
+        <div class="affinity-list" id="affinityList"></div>
+      </aside>
+      <button id="restartButton" class="restart-link" type="button">↺ Reiniciar história</button>
+    </section>
+
+    <section id="endingScreen" class="screen ending-screen hidden">
+      <div class="ending-symbol">✧</div>
+      <p class="eyebrow">FIM DO CAPÍTULO</p>
+      <h1 id="endingTitle">Um novo capítulo começa</h1>
+      <p id="endingText" class="intro"></p>
+      <div id="endingRelationships" class="ending-relationships"></div>
+      <button id="playAgainButton" class="primary-button" type="button">Jogar novamente <span>↻</span></button>
+      <p class="tiny-note">Cada escolha cria uma história diferente.</p>
+    </section>
+
+    <footer class="site-footer">ENTRE OLHARES <span>•</span> FEITO DE ESCOLHAS E POSSIBILIDADES</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
